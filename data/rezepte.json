@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "rezepte": [
+    {
+      "id": "spaghetti-aglio-e-olio",
+      "titel": "Spaghetti Aglio e Olio",
+      "portionen": 2,
+      "zeit": "15 Min.",
+      "tags": ["Pasta", "vegetarisch", "schnell", "Beispiel"],
+      "bild": "",
+      "quelle": "Beispielrezept – kannst du löschen",
+      "zutaten": [
+        { "menge": 200, "einheit": "g", "name": "Spaghetti" },
+        { "menge": 4, "einheit": "Zehen", "name": "Knoblauch, in dünnen Scheiben" },
+        { "menge": 5, "einheit": "EL", "name": "Olivenöl" },
+        { "menge": 1, "einheit": "", "name": "getrocknete Chili, zerbröselt" },
+        { "menge": 0.5, "einheit": "Bund", "name": "Petersilie, gehackt" },
+        { "menge": null, "einheit": "", "name": "Salz" }
+      ],
+      "schritte": [
+        "Spaghetti in kräftig gesalzenem Wasser al dente kochen. Eine Tasse Nudelwasser aufheben.",
+        "Währenddessen das Olivenöl in einer großen Pfanne bei mittlerer Hitze erwärmen, Knoblauch und Chili darin goldgelb werden lassen (nicht braun!).",
+        "Spaghetti abgießen, in die Pfanne geben und mit einem Schuss Nudelwasser schwenken, bis eine leicht cremige Soße entsteht.",
+        "Petersilie unterheben, mit Salz abschmecken und sofort servieren."
+      ],
+      "notizen": "Wer mag, reibt etwas Zitronenschale darüber.",
+      "erstellt": "2026-12-05",
+      "geaendert": "2026-12-05"
+    }
+  ]
+}
