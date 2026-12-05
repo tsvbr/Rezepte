@@ -54,7 +54,15 @@
       ],
       "notizen": "Wer mag, reibt etwas Zitronenschale darüber.",
       "erstellt": "2026-12-05",
-      "geaendert": "2026-12-05"
+      "geaendert": "2026-12-05",
+      "naehrwerte": {
+        "kcal": 575,
+        "eiweiss": 13,
+        "kohlenhydrate": 72,
+        "fett": 24,
+        "geschaetzt": true
+      },
+      "kategorie": "Hauptgericht"
     },
     {
       "id": "chili-con-carne",
@@ -165,7 +173,15 @@
       ],
       "notizen": "Am nächsten Tag schmeckt es noch besser. Reste halten im Kühlschrank 3 Tage und lassen sich gut einfrieren.",
       "erstellt": "2026-12-05",
-      "geaendert": "2026-12-05"
+      "geaendert": "2026-12-05",
+      "naehrwerte": {
+        "kcal": 510,
+        "eiweiss": 34,
+        "kohlenhydrate": 36,
+        "fett": 22,
+        "geschaetzt": true
+      },
+      "kategorie": "Hauptgericht"
     },
     {
       "id": "haehnchengeschnetzeltes-mit-spaetzle",
@@ -278,7 +294,15 @@
       ],
       "notizen": "Wird die Soße zu dünn, 1–2 Minuten offen köcheln lassen. Ist sie zu dick, einen Schluck Wasser einrühren.",
       "erstellt": "2026-12-05",
-      "geaendert": "2026-12-05"
+      "geaendert": "2026-12-05",
+      "naehrwerte": {
+        "kcal": 860,
+        "eiweiss": 45,
+        "kohlenhydrate": 100,
+        "fett": 29,
+        "geschaetzt": true
+      },
+      "kategorie": "Hauptgericht"
     }
   ]
 }

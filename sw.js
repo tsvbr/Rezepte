@@ -1,5 +1,5 @@
 // Offline-Unterstützung: erst Netzwerk (damit Updates sofort ankommen), sonst gespeicherte Kopie.
-const CACHE = 'rezepte-v1';
+const CACHE = 'rezepte-v2';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'data/rezepte.json'];
 
 self.addEventListener('install', (e) => {

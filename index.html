@@ -14,6 +14,7 @@
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("rezepte.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
 <header class="topbar">
@@ -24,6 +25,13 @@
   <div class="topactions" id="topActions"></div>
 </header>
 <main id="view" tabindex="-1"></main>
+<div id="floatTimers" hidden></div>
+<nav class="tabs" id="tabs" aria-label="Bereiche">
+  <a href="#/" data-tab="liste"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2M9 7c0-1 1-1 1-2M14 7c0-1 1-1 1-2"/></svg>Rezepte</a>
+  <a href="#/woche" data-tab="woche"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Woche</a>
+  <a href="#/kuehlschrank" data-tab="kuehlschrank"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="5.5" y="2.5" width="13" height="19" rx="3"/><path d="M5.5 10h13M9 6v1.5M9 13v3"/></svg>Kühlschrank</a>
+  <a href="#/einkauf" data-tab="einkauf"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>Einkauf<span class="badge" id="tabBadge" hidden></span></a>
+</nav>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="app.js"></script>
 </body>

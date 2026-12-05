@@ -3,6 +3,13 @@
 Meine Rezept-App fürs iPhone, eine Web-App, die über GitHub Pages läuft.
 Auf dem iPhone in Safari öffnen, dann **Teilen → Zum Home-Bildschirm**.
 
+## Funktionen
+
+Rezepte mit Suche und Kategorien, Portionen umrechnen, Kochmodus mit Timern, Wischen, Vorlesen und Sprachsteuerung,
+Einkaufsliste (auch an iPhone-Erinnerungen per Kurzbefehl), Wochenplaner, „Was koche ich heute?“, Kühlschrank-Suche,
+Ersatz-Vorschläge, Umrechnung amerikanischer Einheiten, geschätzte Nährwerte, Kochnotizen, Teilen, Hell/Dunkel.
+Wochenplan, Einkaufsliste und Kühlschrank werden nur auf dem jeweiligen Gerät gespeichert.
+
 ## Aufbau
 
 | Datei | Inhalt |
@@ -38,6 +45,10 @@ bestehende werden anhand der `id` ersetzt. Alle anderen Rezepte bleiben unverän
       ],
       "schritte": ["Ein Schritt pro Eintrag …"],
       "notizen": "",
+      "kategorie": "Hauptgericht",       // optional: Hauptgericht, Beilage, Suppe, Salat, Frühstück, Snack, Dessert, Backen, Getränk
+      "emoji": "🍛",                     // optional, sonst automatisch
+      "naehrwerte": { "kcal": 520, "eiweiss": 24, "kohlenhydrate": 60, "fett": 18, "geschaetzt": true },  // pro Portion
+      "kochnotizen": [{ "datum": "2026-12-06", "text": "Nächstes Mal weniger Chili" }],  // schreibt die App selbst
       "erstellt": "2026-12-05",
       "geaendert": "2026-12-05"
     }
@@ -47,4 +58,8 @@ bestehende werden anhand der `id` ersetzt. Alle anderen Rezepte bleiben unverän
 
 - `menge` ist immer eine Zahl für die angegebenen `portionen` (z. B. `0.5`, keine Brüche als Text).
 - Übliche Einheiten: g, kg, ml, l, EL, TL, Prise, Bund, Dose, Pck., Stück, Zehen, Scheiben, Handvoll.
+- Schritte möglichst als „Kurzer Titel (ca. 10 Min.): Anleitung …“ schreiben. Der Titel wird im Kochmodus zur Überschrift, Zeitangaben werden zu Timern.
+- Nährwerte immer grob schätzen (pro Portion, ohne optionale Beilagen) und `"geschaetzt": true` setzen.
+- Fotos: ein schönes Standbild aus dem Video als JPG nach `images/<id>.jpg` (max. ca. 1400 px), Pfad in `bild`.
+- `kochnotizen` gehören dem Nutzer: beim Ändern eines Rezepts nie löschen.
 - Die Datei muss gültiges JSON bleiben (UTF-8, 2 Leerzeichen eingerückt).
