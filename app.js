@@ -73,7 +73,7 @@ window.imgFallback = function (img) {
 /* ---------- Mengen: parsen, skalieren, formatieren ---------- */
 const UNITS = ['g', 'kg', 'mg', 'ml', 'l', 'cl', 'dl', 'el', 'tl', 'msp', 'msp.', 'prise', 'prisen', 'bund', 'dose', 'dosen',
   'pck', 'pck.', 'päckchen', 'packung', 'stück', 'stk', 'stk.', 'becher', 'tasse', 'tassen', 'zehe', 'zehen', 'scheibe',
-  'scheiben', 'handvoll', 'glas', 'gläser', 'zweig', 'zweige', 'blatt', 'blätter', 'tropfen', 'schuss', 'cup', 'cups', 'oz'];
+  'scheiben', 'handvoll', 'glas', 'gläser', 'zweig', 'zweige', 'blatt', 'blätter', 'tropfen', 'schuss', 'tüte', 'tüten', 'cup', 'cups', 'oz'];
 const FRAC = { '½': 0.5, '¼': 0.25, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3, '⅛': 0.125 };
 
 function parseNum(s) {

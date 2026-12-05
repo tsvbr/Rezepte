@@ -6,16 +6,45 @@
       "titel": "Spaghetti Aglio e Olio",
       "portionen": 2,
       "zeit": "15 Min.",
-      "tags": ["Pasta", "vegetarisch", "schnell", "Beispiel"],
+      "tags": [
+        "Pasta",
+        "vegetarisch",
+        "schnell",
+        "Beispiel"
+      ],
       "bild": "",
       "quelle": "Beispielrezept – kannst du löschen",
       "zutaten": [
-        { "menge": 200, "einheit": "g", "name": "Spaghetti" },
-        { "menge": 4, "einheit": "Zehen", "name": "Knoblauch, in dünnen Scheiben" },
-        { "menge": 5, "einheit": "EL", "name": "Olivenöl" },
-        { "menge": 1, "einheit": "", "name": "getrocknete Chili, zerbröselt" },
-        { "menge": 0.5, "einheit": "Bund", "name": "Petersilie, gehackt" },
-        { "menge": null, "einheit": "", "name": "Salz" }
+        {
+          "menge": 200,
+          "einheit": "g",
+          "name": "Spaghetti"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehen",
+          "name": "Knoblauch, in dünnen Scheiben"
+        },
+        {
+          "menge": 5,
+          "einheit": "EL",
+          "name": "Olivenöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "name": "getrocknete Chili, zerbröselt"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "name": "Petersilie, gehackt"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Salz"
+        }
       ],
       "schritte": [
         "Spaghetti in kräftig gesalzenem Wasser al dente kochen. Eine Tasse Nudelwasser aufheben.",
@@ -24,6 +53,230 @@
         "Petersilie unterheben, mit Salz abschmecken und sofort servieren."
       ],
       "notizen": "Wer mag, reibt etwas Zitronenschale darüber.",
+      "erstellt": "2026-12-05",
+      "geaendert": "2026-12-05"
+    },
+    {
+      "id": "chili-con-carne",
+      "titel": "Chili con Carne",
+      "portionen": 8,
+      "zeit": "ca. 1 ½ Std.",
+      "tags": [
+        "Rind",
+        "Eintopf",
+        "großer Topf"
+      ],
+      "bild": "",
+      "quelle": "",
+      "zutaten": [
+        {
+          "menge": 1000,
+          "einheit": "g",
+          "name": "Rinderhack oder gemischtes Hack"
+        },
+        {
+          "menge": 4,
+          "einheit": "Stück",
+          "name": "Paprika, gewürfelt"
+        },
+        {
+          "menge": 3,
+          "einheit": "",
+          "name": "große Zwiebeln, gewürfelt"
+        },
+        {
+          "menge": 4,
+          "einheit": "Zehen",
+          "name": "Knoblauch, fein gehackt"
+        },
+        {
+          "menge": 2,
+          "einheit": "kg",
+          "name": "passierte Tomaten"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "name": "Kidneybohnen, abgetropft"
+        },
+        {
+          "menge": 285,
+          "einheit": "g",
+          "name": "Mais, abgetropft"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "name": "Öl zum Anbraten"
+        },
+        {
+          "abschnitt": "Gewürze"
+        },
+        {
+          "menge": 2,
+          "einheit": "TL",
+          "name": "Kreuzkümmel"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "name": "Paprikapulver (edelsüß oder geräuchert)"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "name": "Chiliflocken oder -pulver",
+          "bis": 2
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "name": "Oregano, getrocknet"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Salz & Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Optional: 1 Prise Zucker oder 1 TL Kakao"
+        },
+        {
+          "abschnitt": "Zum Servieren"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Crème fraîche"
+        }
+      ],
+      "schritte": [
+        "Gemüse schnippeln (ca. 15 Min.): Zwiebeln fein würfeln, Knoblauch fein hacken, Paprika entkernen und in ca. 1 cm große Würfel schneiden. Bohnen und Mais in einem Sieb abspülen und gut abtropfen lassen.",
+        "Hack scharf anbraten (ca. 10 Min.): Öl im großen Topf (mind. 6 Liter) richtig heiß werden lassen, Hack hineingeben und krümelig braun anbraten. Die ersten 2–3 Minuten nicht rühren. Tipp: 1 kg besser in zwei Portionen braten, sonst wird es matschig.",
+        "Zwiebeln zum Hack geben und ca. 4 Minuten glasig dünsten. Dann den Knoblauch dazu und noch 1 Minute mitbraten.",
+        "Gewürze anrösten (1 Min.): Kreuzkümmel, Paprikapulver, Chili und Oregano direkt aufs Hack streuen und unter Rühren mitrösten, bis es duftet. Mit Chili erst vorsichtig sein, nachschärfen geht immer.",
+        "Paprikawürfel unterrühren und 3 Minuten mitbraten.",
+        "Passierte Tomaten dazugießen, gut salzen und pfeffern. Einmal aufkochen, dann die Hitze runterdrehen und 45 Minuten ohne Deckel sanft köcheln lassen, ab und zu umrühren. Ist es zu dick, einen Schluck Wasser dazu.",
+        "Kidneybohnen und Mais unterrühren und weitere 10 Minuten mitköcheln.",
+        "Abschmecken: fad → mehr Salz, zu sauer → eine Prise Zucker, zu mild → mehr Chili, mehr Tiefe → 1 TL Kakao.",
+        "In Schüsseln füllen und mit einem Klecks Crème fraîche servieren. Dazu passen Brot, Reis oder Tortilla-Chips."
+      ],
+      "notizen": "Am nächsten Tag schmeckt es noch besser. Reste halten im Kühlschrank 3 Tage und lassen sich gut einfrieren.",
+      "erstellt": "2026-12-05",
+      "geaendert": "2026-12-05"
+    },
+    {
+      "id": "haehnchengeschnetzeltes-mit-spaetzle",
+      "titel": "Hähnchengeschnetzeltes mit Spätzle",
+      "portionen": 4,
+      "zeit": "ca. 45 Min.",
+      "tags": [
+        "Hähnchen",
+        "Champignons",
+        "Spätzle"
+      ],
+      "bild": "",
+      "quelle": "",
+      "zutaten": [
+        {
+          "abschnitt": "Für die Soße"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "name": "Hähnchenbrust"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "name": "Champignons"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "name": "große Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehen",
+          "name": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "Tüten",
+          "name": "Knorr Jäger Soße"
+        },
+        {
+          "menge": 500,
+          "einheit": "ml",
+          "name": "kaltes Wasser (für die Soße, Menge laut Packung)"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "name": "Crème fraîche (1 Becher)"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "Öl",
+          "bis": 2
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "name": "Paprikapulver"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Salz & Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Optional: 1 Prise Chili"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "TL",
+          "name": "Senf (optional)"
+        },
+        {
+          "abschnitt": "Für die Spätzle"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "name": "getrocknete Spätzle"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "Salz fürs Nudelwasser"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "Butter (optional)"
+        }
+      ],
+      "schritte": [
+        "Soße vorbereiten: Beide Tüten Jäger Soße mit 500 ml kaltem Wasser (Menge laut Packung) in einem Messbecher klümpchenfrei verrühren und bereitstellen. So steht die Mischung später fertig da, wenn es schnell gehen muss.",
+        "Großen Topf mit ca. 3 Litern Wasser aufsetzen, Deckel drauf.",
+        "Schnippeln (ca. 10 Min.): Hähnchen in dünne Streifen schneiden, Champignons putzen und in Scheiben schneiden, Zwiebel fein würfeln, Knoblauch fein hacken. Tipp: Champignons nicht waschen, nur mit Küchenpapier abreiben.",
+        "Hähnchen anbraten (ca. 6 Min.): Öl in einer großen Pfanne richtig heiß werden lassen, Streifen nebeneinander hineinlegen und rundum goldbraun braten. Salzen, pfeffern, dann aus der Pfanne nehmen und auf einen Teller legen.",
+        "Pilze trocken braten (ca. 8 Min.): Champignons ohne extra Öl in dieselbe Pfanne. Erst geben sie Wasser ab, das verdampft, dann bekommen sie Farbe. Wenig rühren, leicht salzen und pfeffern.",
+        "Parallel: Kocht das Wasser, 1 EL Salz und die Spätzle hinein. Kochzeit laut Packung (meist 12–15 Min.), ab und zu umrühren. Direkt mit dem nächsten Schritt weitermachen.",
+        "Zwiebel zu den Pilzen geben und ca. 3 Minuten glasig anschwitzen, Knoblauch in der letzten Minute dazu.",
+        "Die vorbereitete Soßenmischung noch einmal kurz durchrühren, in die Pfanne gießen, aufkochen lassen und rühren, bis die Soße andickt (ca. 3 Min.).",
+        "Hitze auf klein stellen. Crème fraîche einrühren, Hähnchen samt Saft vom Teller zurück in die Pfanne geben und 2 Minuten ziehen lassen.",
+        "Abschmecken mit Paprikapulver, Pfeffer und bei Bedarf etwas Chili. Erst probieren, dann salzen, die Jäger Soße ist schon kräftig gesalzen. Wer mag: ½ TL Senf einrühren.",
+        "Spätzle abgießen, nach Wunsch mit 1 EL Butter im Topf durchschwenken. Auf die Teller geben und die Soße großzügig darüber."
+      ],
+      "notizen": "Wird die Soße zu dünn, 1–2 Minuten offen köcheln lassen. Ist sie zu dick, einen Schluck Wasser einrühren.",
       "erstellt": "2026-12-05",
       "geaendert": "2026-12-05"
     }
