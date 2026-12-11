@@ -303,6 +303,129 @@
         "geschaetzt": true
       },
       "kategorie": "Hauptgericht"
+    },
+    {
+      "id": "bolognese-mit-lauch",
+      "titel": "Spaghetti Bolognese mit Lauch",
+      "portionen": 4,
+      "zeit": "ca. 1 ¼ Std.",
+      "kategorie": "Hauptgericht",
+      "tags": [
+        "Pasta",
+        "Hack",
+        "Klassiker"
+      ],
+      "bild": "",
+      "quelle": "",
+      "zutaten": [
+        {
+          "abschnitt": "Für die Soße"
+        },
+        {
+          "menge": 500,
+          "einheit": "g",
+          "name": "gemischtes Hack oder Rinderhack"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "name": "Zwiebel"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "name": "Karotten (ca. 150 g)"
+        },
+        {
+          "menge": 1,
+          "einheit": "Stange",
+          "name": "Lauch (nur weiß und hellgrün, ca. 150 g)"
+        },
+        {
+          "menge": 2,
+          "einheit": "Zehen",
+          "name": "Knoblauch"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "name": "Olivenöl"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "name": "Tomatenmark"
+        },
+        {
+          "menge": 150,
+          "einheit": "ml",
+          "name": "Rotwein (optional, sonst Brühe)"
+        },
+        {
+          "menge": 800,
+          "einheit": "g",
+          "name": "stückige Tomaten (2 Dosen)"
+        },
+        {
+          "menge": 100,
+          "einheit": "ml",
+          "name": "Milch"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "name": "Lorbeerblatt"
+        },
+        {
+          "menge": 1,
+          "einheit": "TL",
+          "name": "Oregano, getrocknet"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Salz & Pfeffer"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "1 Prise Zucker"
+        },
+        {
+          "abschnitt": "Dazu"
+        },
+        {
+          "menge": 400,
+          "einheit": "g",
+          "name": "Spaghetti oder Tagliatelle"
+        },
+        {
+          "menge": 40,
+          "einheit": "g",
+          "name": "Parmesan, gerieben"
+        }
+      ],
+      "schritte": [
+        "Gemüse schneiden (ca. 10 Min.): Zwiebel, Karotten und Knoblauch sehr fein würfeln. Lauch längs halbieren, in feine Streifen schneiden und im Sieb gründlich waschen, weil zwischen den Schichten oft Sand steckt. Gut abtropfen lassen.",
+        "Hack anbraten (ca. 8 Min.): Olivenöl in einem großen Topf stark erhitzen, Hack hineingeben und krümelig braun braten. Die ersten Minuten nicht rühren, damit es Röstaromen bekommt.",
+        "Gemüse dazu (ca. 5 Min.): Zwiebel, Karotten und Lauch zum Hack geben und bei mittlerer Hitze weich dünsten. Der Lauch soll glasig werden, aber nicht braun. Knoblauch in der letzten Minute dazugeben.",
+        "Tomatenmark anrösten (1 Min.): Tomatenmark einrühren und unter Rühren kurz mitrösten.",
+        "Ablöschen (ca. 2 Min.): Mit Rotwein oder Brühe ablöschen und einkochen lassen, bis kaum noch Flüssigkeit da ist.",
+        "Köcheln lassen (ca. 45 Min.): Tomaten, Lorbeerblatt, Oregano, Salz, Pfeffer und eine Prise Zucker dazugeben. Aufkochen, dann bei kleiner Hitze mit halb aufgelegtem Deckel köcheln lassen und ab und zu umrühren. Wird sie zu dick, einen Schluck Wasser dazu. Mehr Zeit schadet nicht, bis zu 1 ½ Std. wird sie noch besser.",
+        "Milch einrühren (ca. 10 Min.): Milch unterrühren und offen weiterköcheln lassen. Das macht die Soße runder und milder.",
+        "Nudeln kochen (ca. 10 Min.): Währenddessen die Nudeln in kräftig gesalzenem Wasser nach Packung bissfest kochen. Eine Tasse Nudelwasser aufheben.",
+        "Abschmecken und servieren: Lorbeerblatt herausnehmen, mit Salz und Pfeffer abschmecken. Nudeln abgießen, mit der Soße und einem Schuss Nudelwasser vermengen und mit Parmesan servieren."
+      ],
+      "notizen": "Lauch statt Staudensellerie: schmeckt milder und etwas süßer. Wer die Sellerie-Note vermisst, reibt ein kleines Stück Knollensellerie dazu oder nimmt eine Prise Selleriesalz. Die Soße schmeckt am nächsten Tag noch besser und lässt sich gut einfrieren.",
+      "naehrwerte": {
+        "kcal": 890,
+        "eiweiss": 42,
+        "kohlenhydrate": 84,
+        "fett": 35,
+        "geschaetzt": true
+      },
+      "erstellt": "2026-12-11",
+      "geaendert": "2026-12-11"
     }
   ]
 }
