@@ -426,6 +426,171 @@
       },
       "erstellt": "2026-12-11",
       "geaendert": "2026-12-11"
+    },
+    {
+      "id": "crispy-rice-lachs-bowl",
+      "titel": "Crispy Rice Lachs-Bowl",
+      "portionen": 2,
+      "zeit": "ca. 50 Min.",
+      "kategorie": "Hauptgericht",
+      "tags": [
+        "Lachs",
+        "Reis",
+        "Bowl",
+        "Ofen"
+      ],
+      "emoji": "🍣",
+      "bild": "images/crispy-rice-lachs-bowl.jpg",
+      "quelle": "Instagram, nicoceps (10 Abendessen-Ideen, Rezept 6/10)",
+      "zutaten": [
+        {
+          "abschnitt": "Crispy Rice"
+        },
+        {
+          "menge": 350,
+          "einheit": "g",
+          "name": "Reis (Jasmin oder Basmati), gekocht"
+        },
+        {
+          "menge": 4,
+          "einheit": "EL",
+          "name": "helle Sojasauce"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "name": "Sesamöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "Crispy Chiliöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "Paprikapulver edelsüß"
+        },
+        {
+          "abschnitt": "Lachs"
+        },
+        {
+          "menge": 250,
+          "einheit": "g",
+          "name": "Lachsfilet"
+        },
+        {
+          "menge": 2,
+          "einheit": "",
+          "name": "Zitronenscheiben"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Salz & Pfeffer"
+        },
+        {
+          "abschnitt": "Sauce"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "name": "Skyr"
+        },
+        {
+          "menge": 200,
+          "einheit": "g",
+          "name": "Naturjoghurt"
+        },
+        {
+          "menge": 2,
+          "einheit": "EL",
+          "name": "Mayonnaise light"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "Sriracha"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "süße Sojasauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "Sesamöl"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "Sojasauce"
+        },
+        {
+          "menge": 1,
+          "einheit": "EL",
+          "name": "Zitronensaft"
+        },
+        {
+          "menge": 1,
+          "einheit": "Zehe",
+          "name": "Knoblauch"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Salz & Pfeffer"
+        },
+        {
+          "abschnitt": "Für die Bowl"
+        },
+        {
+          "menge": 1,
+          "einheit": "",
+          "name": "Avocado"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "",
+          "name": "Gurke"
+        },
+        {
+          "menge": 100,
+          "einheit": "g",
+          "name": "Edamame"
+        },
+        {
+          "menge": 0.5,
+          "einheit": "Bund",
+          "name": "Frühlingszwiebeln"
+        },
+        {
+          "menge": null,
+          "einheit": "",
+          "name": "Sesamkörner"
+        }
+      ],
+      "schritte": [
+        "Vorbereiten: Ofen auf 200 °C Umluft vorheizen und ein Blech mit Backpapier belegen. Den Reis kochen, falls du keinen vom Vortag hast.",
+        "Reis würzen: Reis aufs Blech geben, mit heller Sojasauce, Sesamöl, Chiliöl und Paprikapulver gut vermengen und flach verteilen. Je dünner die Schicht, desto knuspriger wird er.",
+        "Reis backen (35 Min.): Den Reis 35 Minuten im Ofen knusprig backen. Nach 23 Min. kommt der Lachs mit aufs Blech.",
+        "Lachs dazu (12 Min.): Lachs salzen und pfeffern, die Zitronenscheiben auflegen und für die letzten 12 Minuten neben den Reis aufs Blech legen.",
+        "Sauce anrühren: Währenddessen Skyr, Joghurt, Mayonnaise, Sriracha, süße Sojasauce, Sesamöl, Sojasauce und Zitronensaft verrühren. Knoblauch hineinpressen, mit Salz und Pfeffer abschmecken.",
+        "Gemüse schneiden: Avocado und Gurke würfeln, Frühlingszwiebeln in feine Ringe schneiden. Edamame bereitstellen (TK-Edamame vorher kurz in kochendem Wasser auftauen).",
+        "Alles vermengen: Zitronenscheiben vom Lachs nehmen und den Lachs in einer großen Schüssel mit der Gabel zerpflücken. Avocado, Gurke, Edamame, Frühlingszwiebeln und den Crispy Rice dazugeben, die Sauce darübergießen und alles gut vermischen.",
+        "Servieren: Mit Sesam bestreuen und direkt essen, solange der Reis noch knusprig ist."
+      ],
+      "notizen": "Im Video wird der Reis vorher gekocht. Ob die 350 g Roh- oder Kochgewicht sind, steht nicht dabei. Die Nährwerte gehen von Rohgewicht aus, mit 350 g gekochtem Reis wären es etwa 1100 kcal pro Portion.",
+      "naehrwerte": {
+        "kcal": 1450,
+        "eiweiss": 62,
+        "kohlenhydrate": 155,
+        "fett": 58,
+        "geschaetzt": true
+      },
+      "erstellt": "2026-12-13",
+      "geaendert": "2026-12-13"
     }
   ]
 }
