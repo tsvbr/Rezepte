@@ -1212,7 +1212,9 @@ function uniqueId(base) {
 
 function errText(err) {
   if (err.status === 401) return 'Zugangsschlüssel ungültig oder abgelaufen';
-  if (err.status === 403 || err.status === 404) return 'Keine Schreibrechte – prüfe den Zugangsschlüssel';
+  const gm = err.body && err.body.message ? ` (GitHub ${err.status}: ${err.body.message})` : err.status ? ` (GitHub ${err.status})` : '';
+  if (err.status === 404) return 'Projekt nicht gefunden oder Schlüssel hat keinen Zugriff darauf' + gm;
+  if (err.status === 403) return 'Schlüssel darf das nicht' + gm;
   if (!navigator.onLine) return 'Keine Internetverbindung';
   return err.message || 'Etwas ist schiefgelaufen';
 }
@@ -1247,19 +1249,24 @@ function viewSettings() {
     <p class="status">${state.rezepte.length} Rezepte · zuletzt geladen von: ${esc(state.quelle || '–')}</p>`;
 
   $('#saveTok').onclick = async () => {
-    const t = $('#tok').value.trim();
+    const t = $('#tok').value.replace(/[\s\u200B-\u200D\uFEFF]/g, '');
     const rp = $('#rep').value.trim() || DEFAULT_REPO;
     store.set(LS.repo, rp);
     if (t) store.set(LS.token, t); else store.del(LS.token);
     if (!t) { toast('Gespeichert'); return viewSettings(); }
+    if (/\s/.test(t) || !/^(github_pat_|ghp_)/.test(t)) {
+      toast('Der Schlüssel sieht unvollständig aus. Er muss mit „github_pat_“ beginnen und darf keine Leerzeichen enthalten.', 6000); return;
+    }
     try {
       const info = await gh('');
-      if (info.permissions && !info.permissions.push) { toast('Schlüssel hat keine Schreibrechte', 4000); return; }
+      if (info.permissions && info.permissions.push === false && info.permissions.admin === false) {
+        toast('Schlüssel kann das Projekt lesen, aber nicht ändern. Bei „Contents“ muss „Read and write“ stehen.', 6000); return;
+      }
       if (info.full_name && info.full_name !== rp) store.set(LS.repo, info.full_name);
       toast('Passt! Du kannst jetzt Rezepte speichern.');
       load(true);
       viewSettings();
-    } catch (err) { toast(errText(err), 4000); }
+    } catch (err) { toast(errText(err), 8000); }
   };
   const rm = $('#rmTok');
   if (rm) rm.onclick = () => { store.del(LS.token); toast('Entfernt'); viewSettings(); };
