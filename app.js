@@ -238,7 +238,8 @@ function factorFor(r) {
 async function gh(path, opts = {}) {
   const headers = { Accept: 'application/vnd.github+json', ...(opts.headers || {}) };
   if (token()) headers.Authorization = 'Bearer ' + token();
-  const res = await fetch(`https://api.github.com/repos/${repo()}/${path}`, { ...opts, headers, cache: 'no-store' });
+  const url = `https://api.github.com/repos/${repo()}` + (path ? '/' + path : '');
+  const res = await fetch(url, { ...opts, headers, cache: 'no-store' });
   if (!res.ok) {
     const err = new Error('GitHub ' + res.status);
     err.status = res.status;
